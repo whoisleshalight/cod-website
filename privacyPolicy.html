@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preload" href="./assets/fonts/square.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/gilroy.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/gilroy-medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/gilroy-light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/gilroy-bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialWide-ultralight.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialWide-ultrabold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialWide-thin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialWide-semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialWide-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialWide-medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialWide-light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialWide-bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialUltrawide-ultralight.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialUltrawide-ultrabold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialUltrawide-thin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialUltrawide-semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialUltrawide-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialUltrawide-medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialUltrawide-light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialUltrawide-bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialSemiwide-ultralight.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialSemiwide-ultrabold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialSemiwide-thin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialSemiwide-semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialSemiwide-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialSemiwide-medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialSemiwide-light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialSemiwide-bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialExtrawide-ultralight.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialExtrawide-ultrabold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialExtrawide-thin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialExtrawide-semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialExtrawide-normal.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialExtrawide-medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialExtrawide-light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachialExtrawide-bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/Brachial.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachial-ultralight.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachial-ultrabold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachial-thin.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachial-semibold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/Brachial.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachial-medium.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachial-light.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+<link rel="preload" href="./assets/fonts/brachial-bold.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+
+  <link rel="shortcut icon" href="./assets/img/favicon.svg">
+  <title>Privacy Policy Page</title>
+  <style>
+    .loader {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 9999;
+      transition: all 0.3s ease 0s;
+      background-color: #131619;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px;
+      font-family: "square";
+    }
+
+    .loader .loader__logo {
+      margin-bottom: 24px;
+      flex: 1 1 auto;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .loader .loader__logo img {
+      width: 10vw;
+      object-fit: contain;
+    }
+
+    .loader .loader__info {
+      letter-spacing: 2px;
+      font-size: 26px;
+    }
+
+    [data-fls-loaded] .loader {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    @media (max-width: 768px) {
+      .loader .loader__logo img {
+        width: 70vw;
+        object-fit: contain;
+      }
+      .loader .loader__info {
+        display: none;
+      }
+    }
+    /* 
+    body:has(.spollers__item:nth-child(1)) .cursor__ball--big .cursor__ball {
+      background-image: url("@img/features/01.jpg");
+      background-position: center;
+    } */
+
+    body:has(.spollers__item:nth-child(1):hover)
+      .cursor__ball--big
+      .cursor__ball {
+      background-position: center;
+      background-image: url("./assets/img/features/01.jpg");
+      background-size: cover;
+      transform-origin: center;
+    }
+    body:has(.spollers__item:nth-child(2):hover)
+      .cursor__ball--big
+      .cursor__ball {
+      background-image: url("./assets/img/features/02.jpg");
+      background-size: cover;
+    }
+    body:has(.spollers__item:nth-child(3):hover)
+      .cursor__ball--big
+      .cursor__ball {
+      background-image: url("./assets/img/features/03.jpg");
+      background-size: cover;
+      background-position: center;
+    }
+    body:has(.spollers__item:nth-child(4):hover)
+      .cursor__ball--big
+      .cursor__ball {
+      background-image: url("./assets/img/features/04.jpg");
+      background-size: cover;
+    }
+  </style>  <script type="module" crossorigin src="./js/app.min.js?v=1769609000246"></script>
+  <link rel="stylesheet" crossorigin href="./css/app.min.css?v=1769609000246">
+  <link rel="stylesheet" crossorigin href="./css/privacyPolicy.min.css?v=1769609000246">
+</head>
+
+
+<body>
+    <div class="loader" data-fls-loader="">
+	<div class="loader__logo">
+		<img src="./assets/img/logo.svg" alt="Image">
+	</div>
+	<span class="loader__info"> Завантаження</span>
+	
+</div>
+    <div class="cursor" data-fls-customcursor="">
+  <div class="cursor__ball cursor__ball--big">
+    <div class="cursor__ball">
+      <svg height="30" width="30">
+        <circle cx="15" cy="15" r="12" stroke-width="0"></circle>
+      </svg>
+    </div>
+  </div>
+  <div class="cursor__ball cursor__ball--small">
+    <svg height="10" width="10">
+      <circle cx="5" cy="5" r="4" stroke-width="0"></circle>
+    </svg>
+  </div>
+</div>
+
+    <div data-fls-scrollto="#main" class="scroll-top" data-fls-topbutton="">
+  <svg width="40" height="41" viewBox="0 0 40 41" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M15 30.5L24.0909 20.5L15 10.5" stroke="white" stroke-width="4" stroke-linecap="square"></path>
+  </svg>
+</div>
+
+    <div class="wrapper" id="main">
+        
+		<header data-fls-header="" data-fls-header-scroll="" data-fls-header-scroll-show="" class="header">
+  <div class="header__container">
+    <div class="header__content">
+      <div class="header__left--content">
+        <a href="index" class="header__logo"><img src="./assets/img/logo.svg" alt="Logo image"></a>
+        <div class="header__menu menu">
+          <nav class="menu__body">
+            <ul class="menu__list">
+              <li class="menu__item">
+                <a href="/fitness" class="menu__link">Зони</a>
+              </li>
+              <li class="menu__item about-home">
+                <a href="#" data-fls-scrollto="#aboutBlock" class="menu__link" data-fls-scrollto-header="">Про нас</a>
+              </li>
+              <li class="menu__item about-site">
+                <a href="/index#aboutBlock" class="menu__link">Про нас</a>
+              </li>
+              <li class="menu__item">
+                <a href="/teams" class="menu__link">Наша команда</a>
+              </li>
+            </ul>
+            <div class="mobile--menu__wrap">
+              <div class="mobile--menu__content">
+                <ul class="mobile--menu__list">
+                  <li class="mobile--menu__item">
+                    <a href="/fitness" class="mobile--menu__link">Зони</a>
+                  </li>
+                  <li class="mobile--menu__item">
+                    <a href="/index#aboutBlock" class="mobile--menu__link" data-fls-menu="">Про нас</a>
+                  </li>
+                  <li class="mobile--menu__item">
+                    <a href="/teams" class="mobile--menu__link">Наша команда</a>
+                  </li>
+                </ul>
+                <div class="mobile--menu__bottom">
+                  <a href="#" class="button__span" data-fls-menu="" data-fls-popup-link="contact">
+                    <span class="button__span--first-box"></span>
+                    <span class="button__box">Contact</span>
+                    <span class="button__span--last-box"></span>
+                  </a>
+                  <div class="mobile--menu__bottom--social">
+                    <div class="mobile--menu__bottom--social-row">
+                      <a href="http://#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                          <path d="M12 0C18.6274 0 24 5.37259 24 12C24 18.1352 19.3955 23.1944 13.4538 23.9121V15.667L16.7001 15.667L17.3734 12H13.4538V10.7031C13.4538 9.73417 13.6439 9.06339 14.0799 8.63483C14.5159 8.20627 15.1979 8.01993 16.1817 8.01993C16.4307 8.01993 16.6599 8.02241 16.8633 8.02736C17.1591 8.03456 17.4002 8.047 17.568 8.06467V4.74048C17.501 4.72184 17.4218 4.70321 17.3331 4.68486C17.1321 4.6433 16.8822 4.60324 16.6136 4.56806C16.0523 4.49453 15.4093 4.4423 14.9594 4.4423C13.1424 4.4423 11.7692 4.83102 10.8107 5.63619C9.65388 6.60791 9.10108 8.18622 9.10108 10.4199V12H6.62659V15.667H9.10108V23.6466C3.87432 22.3498 0 17.6277 0 12C0 5.37259 5.37259 0 12 0Z" fill="white"></path>
+                        </svg>
+                      </a>
+                      <a href="http://#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                          <path d="M18.3952 7.02212C17.6005 7.02368 16.9543 6.3802 16.9528 5.58548C16.9512 4.79076 17.5947 4.14457 18.3898 4.14302C19.1848 4.14146 19.831 4.78531 19.8326 5.58004C19.8338 6.37476 19.1903 7.02057 18.3952 7.02212Z" fill="white"></path>
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M12.0115 18.161C8.60909 18.1676 5.8451 15.4149 5.8385 12.0117C5.83188 8.60923 8.58536 5.84481 11.9878 5.8382C15.3909 5.83159 18.1553 8.5859 18.1619 11.9879C18.1685 15.3912 15.4143 18.1544 12.0115 18.161ZM11.992 8.00035C9.78365 8.00424 7.99594 9.79858 7.99983 12.0074C8.0041 14.2166 9.79882 16.0039 12.0072 15.9996C14.2164 15.9954 16.0041 14.2014 15.9998 11.9922C15.9955 9.78302 14.2008 7.99608 11.992 8.00035Z" fill="white"></path>
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M4.1192 0.646479C4.88126 0.347876 5.75333 0.143362 7.03015 0.0830982C8.31011 0.0216726 8.71872 0.00767102 11.9769 0.00145262C15.2358 -0.00476578 15.6444 0.00766862 16.9244 0.0644334C18.2016 0.119643 19.0741 0.321049 19.8377 0.616544C20.6277 0.920974 21.298 1.33078 21.966 1.99603C22.6339 2.66205 23.0453 3.33002 23.3536 4.1189C23.6518 4.88174 23.8563 5.75306 23.917 7.03068C23.9776 8.31023 23.9924 8.71847 23.9986 11.9771C24.0048 15.2353 23.9916 15.6443 23.9356 16.925C23.88 18.2014 23.679 19.0743 23.3835 19.8375C23.0783 20.6276 22.6693 21.2979 22.004 21.9659C21.3388 22.6342 20.6701 23.0452 19.8812 23.3539C19.1184 23.6517 18.2471 23.8562 16.9702 23.9173C15.6903 23.9779 15.2817 23.9923 12.0224 23.9985C8.76459 24.0048 8.35598 23.9923 7.07605 23.9359C5.79882 23.88 4.92597 23.6789 4.16275 23.3838C3.37271 23.0782 2.70242 22.6696 2.03446 22.004C1.36611 21.3383 0.954386 20.67 0.646458 19.8811C0.347858 19.1186 0.144107 18.2469 0.0830727 16.9705C0.0220359 15.6901 0.00765506 15.2811 0.00143906 12.0229C-0.00480094 8.76435 0.00803667 8.35611 0.0640167 7.07616C0.1204 5.79855 0.320637 4.92606 0.61613 4.16206C0.921328 3.37239 1.33035 2.70248 1.99637 2.03413C2.6616 1.36616 3.33033 0.954017 4.1192 0.646479ZM4.94154 21.3679C5.36494 21.5308 6.00023 21.7252 7.17014 21.7761C8.43607 21.8309 8.81514 21.843 12.0185 21.8368C15.223 21.8309 15.6021 21.8173 16.8676 21.7579C18.0363 21.7022 18.6716 21.5055 19.0939 21.3407C19.6541 21.1218 20.0531 20.8601 20.4722 20.4406C20.8913 20.0195 21.1506 19.6194 21.3676 19.0591C21.5309 18.6354 21.7249 17.9996 21.7758 16.8297C21.8314 15.5646 21.8431 15.1851 21.8368 11.9809C21.831 8.77757 21.8174 8.3981 21.7572 7.13254C21.7019 5.96339 21.5056 5.32808 21.3404 4.90623C21.1215 4.34519 20.8606 3.94705 20.4399 3.52753C20.0192 3.10801 19.6191 2.84945 19.0581 2.6325C18.6355 2.46881 17.9994 2.27518 16.8303 2.22426C15.5643 2.16865 15.1849 2.15737 11.9808 2.1636C8.77743 2.16982 8.39836 2.18264 7.13281 2.24253C5.9633 2.29812 5.32877 2.49447 4.90575 2.65972C4.34587 2.87861 3.94696 3.13872 3.52746 3.5598C3.10871 3.98087 2.84938 4.38018 2.63244 4.94161C2.46993 5.36464 2.27434 6.00072 2.2242 7.16987C2.16898 8.43581 2.15733 8.81529 2.16355 12.0187C2.16939 15.2228 2.18298 15.6023 2.24248 16.8671C2.29729 18.037 2.49518 18.6715 2.65966 19.0949C2.87855 19.6544 3.13944 20.0533 3.55973 20.4729C3.98081 20.8908 4.38088 21.1509 4.94154 21.3679Z" fill="white"></path>
+                        </svg>
+                      </a>
+                      <a href="http://#">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none">
+                          <path fill-rule="evenodd" clip-rule="evenodd" d="M24 12C24 18.6274 18.6274 24 12 24C5.37258 24 0 18.6274 0 12C0 5.37258 5.37258 0 12 0C18.6274 0 24 5.37258 24 12ZM12.43 8.85893C11.2628 9.3444 8.93014 10.3492 5.43189 11.8733C4.86383 12.0992 4.56626 12.3202 4.53917 12.5363C4.49339 12.9015 4.95071 13.0453 5.57348 13.2411C5.65819 13.2678 5.74596 13.2954 5.83594 13.3246C6.44864 13.5238 7.27283 13.7568 7.70129 13.766C8.08994 13.7744 8.52373 13.6142 9.00264 13.2853C12.2712 11.079 13.9584 9.96381 14.0643 9.93977C14.139 9.92281 14.2426 9.90148 14.3128 9.96385C14.3829 10.0262 14.376 10.1443 14.3686 10.176C14.3233 10.3691 12.5281 12.0381 11.5991 12.9018C11.3095 13.171 11.1041 13.362 11.0621 13.4056C10.968 13.5034 10.8721 13.5958 10.78 13.6846C10.2108 14.2333 9.78391 14.6448 10.8036 15.3168C11.2936 15.6397 11.6858 15.9067 12.0769 16.1731C12.5042 16.4641 12.9303 16.7543 13.4816 17.1157C13.6221 17.2078 13.7562 17.3034 13.8869 17.3965C14.3841 17.751 14.8307 18.0694 15.3826 18.0186C15.7032 17.9891 16.0345 17.6876 16.2027 16.7884C16.6002 14.6632 17.3816 10.0585 17.5622 8.16098C17.578 7.99473 17.5581 7.78197 17.5422 7.68857C17.5262 7.59518 17.4928 7.46211 17.3714 7.3636C17.2276 7.24694 17.0056 7.22234 16.9064 7.22408C16.455 7.23203 15.7626 7.47282 12.43 8.85893Z" fill="white"></path>
+                        </svg>
+                      </a>
+                    </div>
+                    <p>Ми в соц.мережах</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </div>
+      <div class="header__right--content">
+        <a href="#" class="button__span" data-fls-popup-link="contact">
+          <span class="button__span--first-box"></span>
+          <span class="button__box">Contact</span>
+          <span class="button__span--last-box"></span>
+        </a>
+      </div>
+    </div>
+    <button type="button" data-fls-menu="" class="menu__icon icon-menu">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+	
+        
+
+<main class="page page--privacyPolicy">
+    <div class="privacyPolicy" data-fls-privacypolicyblock="">
+    <div class="privacyPolicy__top __container anim-line">
+        <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+            <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+            <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+        <h3 class="privacyPolicy__title">ПОЛІТИКА КОНФІДЕНЦІЙНОСТІ</h3>
+        <p class="privacyPolicy__text">
+            Остання оновлена версія: ___ __________ 202_<br>
+            Ця Політика конфіденційності (далі — «Політика») визначає порядок збору, використання, зберігання та захисту
+            персональних даних користувачів веб-сайту COD, а також пов’язаних цифрових сервісів, програмного
+            забезпечення, CRM-системи, мобільного застосунку та інших онлайн-інструментів спортивного клубу COD.<br>
+            Використовуючи Онлайн-сервіси COD, ви підтверджуєте, що ознайомилися з цією Політикою та погоджуєтеся з її
+            умовами. Якщо ви не погоджуєтесь з будь-яким положенням — припиніть використання Онлайн-сервісів.<br>
+            Онлайн-сервіси надаються на умовах «як є» та «як доступно»
+        </p>
+    </div>
+    <div class="privacyPolicy__body">
+        <div class="privacyPolicy__flex __container anim-line">
+            <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+            <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+            <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+            <div class="privacyPolicy__column">
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">1. Терміни</div>
+                    <div class="privacyPolicy__info--text">
+                        Персональні дані — будь-яка інформація, яка дозволяє прямо або опосередковано ідентифікувати
+                        фізичну особу (зокрема ім’я, номер телефону, електронна пошта, IP-адреса тощо) відповідно до
+                        законодавства України та положень GDPR (у разі застосування).<br>
+                        Користувач — будь-яка фізична особа, яка користується Онлайн-сервісами спортивного клубу COD.
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">2. Згода на обробку даних</div>
+                    <div class="privacyPolicy__info--text">
+                        Погоджуючись з цією Політикою, ви надаєте згоду спортивному клубу COD на:
+                        <ul>
+                            <li>отримання, зберігання, систематизацію та видалення ваших персональних даних;</li>
+                            <li>використання персональних даних з метою надання спортивних та супутніх послуг;</li>
+                            <li>передачу персональних даних третім особам у межах, передбачених цією Політикою;</li>
+                            <li>обробку даних для комунікації, аналітики та вдосконалення сервісів COD.</li>
+                        </ul>
+                        Обробка персональних даних здійснюється з метою надання клієнтам COD якісних та персоналізованих
+                        спортивних послуг, управління тренуваннями, розкладом, абонементами, оплатами та взаємодією з
+                        тренерами.
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">3. Правові підстави обробки</div>
+                    <div class="privacyPolicy__info--text">
+                        COD обробляє персональні дані на підставі:
+                        <ul>
+                            <li>виконання договору (реєстрація, абонементи, записи на тренування);</li>
+                            <li>законного інтересу (аналітика, покращення сервісів, безпека);</li>
+                            <li>згоди користувача (маркетингові комунікації, участь у подіях).</li>
+                        </ul>
+                        Ви маєте право відкликати згоду в будь-який момент.
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">4. Які дані ми можемо збирати</div>
+                    <div class="privacyPolicy__info--text">
+                        COD обробляє персональні дані на підставі:
+                        <ul>
+                            <li>виконання договору (реєстрація, абонементи, записи на тренування);</li>
+                            <li>законного інтересу (аналітика, покращення сервісів, безпека);</li>
+                            <li>згоди користувача (маркетингові комунікації, участь у подіях).</li>
+                        </ul>
+                        Ви маєте право відкликати згоду в будь-який момент.
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">5. Дані, що збираються автоматично</div>
+                    <div class="privacyPolicy__info--text">
+                        Під час використання Онлайн-сервісів можуть автоматично збиратися:
+                        <ul>
+                            <li>тип та модель пристрою;</li>
+                            <li>операційна система;</li>
+                            <li>браузер;</li>
+                            <li>дата й час доступу;</li>
+                            <li>переглянуті сторінки;</li>
+                            <li>джерело переходу;</li>
+                            <li>технічні журнали та діагностичні дані.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="privacyPolicy__column">
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">6. Cookie-файли та аналітика</div>
+                    <div class="privacyPolicy__info--text">
+                        COD може використовувати cookie-файли та сторонні інструменти аналітики (зокрема Google
+                        Analytics, Meta Pixel) для:
+                        <ul>
+                            <li>аналізу поведінки користувачів;</li>
+                            <li>покращення UX/UI Онлайн-сервісів;</li>
+                            <li>оптимізації маркетингових кампаній.</li>
+                        </ul>
+                        Ви можете обмежити або вимкнути cookie у налаштуваннях браузера.
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">7. Передача даних третім особам</div>
+                    <div class="privacyPolicy__info--text">
+                        COD може передавати персональні дані:
+                        <ul>
+                            <li>платіжним провайдерам;</li>
+                            <li>сервісам аналітики;</li>
+                            <li>технічним підрядникам;</li>
+                            <li>у випадках, передбачених законом.</li>
+                        </ul>
+                        Усі треті особи зобов’язані забезпечувати конфіденційність та безпеку персональних даних.
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">8. Платежі</div>
+                    <div class="privacyPolicy__info--text">
+                        Онлайн-платежі за послуги COD обробляються сторонніми платіжними сервісами. COD не зберігає дані
+                        банківських карток. Обробка платежів здійснюється відповідно до політик платіжних провайдерів.
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">9. Захист та зберігання даних</div>
+                    <div class="privacyPolicy__info--text">
+                        COD застосовує технічні та організаційні заходи захисту, зокрема:
+                        <ul>
+                            <li>захищені сервери;</li>
+                            <li>обмежений доступ до даних;</li>
+                            <li>HTTPS та TLS-шифрування;</li>
+                            <li>внутрішні процедури контролю доступу.</li>
+                        </ul>
+                        Однак жоден спосіб передачі даних не може гарантувати абсолютну безпеку.
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">10. Права користувача</div>
+                    <div class="privacyPolicy__info--text">
+                        Ви маєте право:
+                        <ul>
+                            <li>отримати доступ до своїх персональних даних;</li>
+                            <li>вимагати їх виправлення або видалення;</li>
+                            <li>відкликати згоду на обробку;</li>
+                            <li>обмежити або заперечити обробку;</li>
+                            <li>подати скаргу до уповноваженого органу.</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="privacyPolicy__info--block">
+                    <div class="privacyPolicy__info--title">11. Видалення облікового запису</div>
+                    <div class="privacyPolicy__info--text">
+                        Ви можете видалити обліковий запис через Онлайн-сервіси COD або звернувшись до служби підтримки.
+                        Після видалення деякі дані можуть зберігатися відповідно до вимог законодавства
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="privacyPolicy__bottom">
+        <div class="__container anim-line">
+            <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+            <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+            <span class="master__content-line __content-line" data-fls-watcher="" data-fls-watcher-once="" data-fls-watcher-threshold="0" data-fls-watcher-margin="100% 0px -10% 0px"></span>
+            <div class="privacyPolicy__bottom--text">
+                COD може періодично оновлювати цю Політику. Оновлена версія набирає чинності з моменту публікації на сайті або в застосунку.<br><br>
+            <strong>З питань конфіденційності звертайтесь: <a href="mailto:privacy@cod.fit">privacy@cod.fit</a></strong>
+            </div>
+        </div>
+    </div>
+</div>
+</main>
+
+	
+        
+		<footer data-fls-footer="" class="footer" data-fls-watcher="" data-fls-watcher-threshold="1" data-fls-watcher-margin="0px 0px 10% 0px">
+  <div class="footer__container __container">
+    <span class="footer__content-line __content-line"></span>
+    <span class="footer__content-line __content-line"></span>
+    <span class="footer__content-line __content-line"></span>
+    <p class="footer__slogan">
+      Приєднуйтеся до нас! Створюймо винятковий простір разом!
+    </p>
+    <div class="footer__body">
+      <ul>
+        <li>
+          <a href="/privacyPolicy">Політика конфіденційності</a>
+        </li>
+        <li>
+          <a href="#">Умови користування</a>
+        </li>
+      </ul>
+      <div class="footer__box">
+        <div class="footer__list-title">Соцмережі:</div>
+        <ul>
+          <li>
+            <a href="#">Instagram</a>
+          </li>
+          <li><a href="#">Linkedin</a></li>
+          <li><a href="#">Facebook</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+	
+    </div>
+<div data-fls-popup="contact" aria-hidden="true" class="popup">
+  <div data-fls-popup-wrapper="" class="popup__wrapper">
+    <div data-fls-popup-body="" class="popup__body">
+      <div class="popup__contact-head">
+        <button data-fls-popup-close="" type="button" class="popup__close">
+          <span></span>
+          <svg width="29" height="25" viewBox="0 0 29 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M28.6167 3.0642L2.57115 24.919L0 21.8548L26.0455 1.77622e-05L28.6167 3.0642Z" fill="#fff"></path>
+            <path d="M0.383339 3.0642L26.4288 24.919L29 21.8548L2.95449 1.77622e-05L0.383339 3.0642Z" fill="#fff"></path>
+          </svg>
+
+          <span></span>
+        </button>
+      </div>
+      <div data-fls-popup-content="" class="popup__text">
+        <h3 class="popup__contact--title">Зв’яжіться з нами</h3>
+        <p class="popup__contact--text">
+          Ми відкриті до співпраці, партнерств та запитів. Напишіть нам, і ми
+          відповімо найближчим часом.
+        </p>
+        <form id="contactForm">
+          <div class="popup__contact--label">
+            <label for="name">Ім’я*</label>
+            <input type="text" name="name" id="name">
+            <div class="text-error">
+              Please enter a valid name (min 3 letters)
+            </div>
+          </div>
+          <div class="popup__contact--label">
+            <label for="phone">Телефон*</label>
+            <input type="tel" name="phone" id="phone">
+            <div class="text-error">
+              Please enter a valid phone (+380991234567).
+            </div>
+          </div>
+          <div class="popup__contact--label">
+            <label for="email">Ваш email*</label>
+            <input type="email" name="email" id="email">
+            <div class="text-error">
+              Please enter a valid email (test.test@gmail.com).
+            </div>
+          </div>
+          <div class="popup__contact--label">
+            <label for="comment">Ваш коментар*</label>
+            <input type="text" name="comment" id="comment">
+          </div>
+          <button type="submit" disabled="">
+            <span></span>Хочу, щоб мені передзвонили<span></span>
+          </button>
+        </form>
+        <div class="popup__contact--bottom">
+          <p>Або звяжіться з нами іншим способом:</p>
+          <div class="popup__contact--bottom__contact">
+            <a href="tel:++380441234567">+380 44 123 45 67</a>
+            <a href="mailto:info@cod.gym.ua">info@cod.gym.ua</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div data-fls-popup="feedback" aria-hidden="true" class="popup">
+  <div data-fls-popup-wrapper="" class="popup__wrapper">
+    <div data-fls-popup-body="" class="popup__body">
+      <button data-fls-popup-close="" type="button" class="popup__close">
+        <svg width="23" height="23" viewBox="0 0 23 23" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path opacity="0.850056" d="M1.73333 1.48883L21.5469 21.0288" stroke="#979797" stroke-linecap="square"></path>
+          <path opacity="0.850056" d="M21.2667 1.48883L1.45309 21.0288" stroke="#979797" stroke-linecap="square"></path>
+        </svg>
+      </button>
+      <div data-fls-popup-content="" class="popup__text">Modal Popup Feetback</div>
+    </div>
+  </div>
+</div>
+
+</body>
+
+</html>
